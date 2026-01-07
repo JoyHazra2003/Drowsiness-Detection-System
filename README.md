@@ -52,15 +52,22 @@ IEEE standard Journal Paper,
 Websites referred:
 
 https://www.codeproject.com/Articles/26897/TrackEye-Real-Time-Tracking-Of-Human-Eyes-
+
 https://realpython.com/face-recognition-with-python/
+
 https://www.pyimagesearch.com/2017/04/03/facial-landmarks-dlib-opencv
+
 https://www.pyimagesearch.com/2017/04/10/detect-eyes-nose-lips-jaw-dlib-opencv
+
 https://www.codeproject.com/Articles/26897/TrackEye-Real-Time-Tracking-Of-HumanEyesUsing-a
+
 https://docs.opencv.org/3.4/d7/d8b/tutorial_py_face_detection.html
+
 https://www.learnopencv.com/training-better-haar-lbp-cascade-eye-detector-opencv/
 
 
 Authors
+
 Smita Jha
 
 Dipa Roy
